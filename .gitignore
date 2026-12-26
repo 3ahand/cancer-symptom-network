@@ -1,0 +1,14 @@
+# R session and generated output
+.Rhistory
+.RData
+.Rproj.user/
+results/
+
+# Local data: never commit patient-level or restricted data
+data/
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.dta
+*.rds

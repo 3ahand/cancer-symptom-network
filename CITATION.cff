@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the published article."
+title: "Longitudinal Symptom Networks in Cancer: Reproducibility Materials"
+doi: 10.1038/s41598-025-29627-6
+url: https://doi.org/10.1038/s41598-025-29627-6
+type: software
+license: "NOASSERTION"
+abstract: "R workflow and supplementary materials for longitudinal symptom network analysis across six time periods."
