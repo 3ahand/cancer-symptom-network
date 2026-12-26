@@ -1,8 +1,25 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the published article."
+message: "If you use these materials, please cite the published article."
 title: "Longitudinal Symptom Networks in Cancer: Reproducibility Materials"
-doi: 10.1038/s41598-025-29627-6
-url: https://doi.org/10.1038/s41598-025-29627-6
 type: software
-license: "NOASSERTION"
+authors:
+  - family-names: Mostajeran
+    given-names: Sahand
+repository-code: "https://github.com/3ahand/cancer-symptom-network"
 abstract: "R workflow and supplementary materials for longitudinal symptom network analysis across six time periods."
+preferred-citation:
+  type: article
+  title: "Longitudinal symptom network patterns in cancer patients during the end of life"
+  authors:
+    - family-names: Mostajeran
+      given-names: Sahand
+    - family-names: Nasirzadeh
+      given-names: Elnaz
+    - family-names: Mohammadian
+      given-names: Ayoub
+  doi: "10.1038/s41598-025-29627-6"
+  journal: "Scientific Reports"
+  year: 2025
+  volume: 15
+  number: "45199"
+  url: "https://www.nature.com/articles/s41598-025-29627-6"

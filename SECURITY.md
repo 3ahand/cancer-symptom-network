@@ -1,0 +1,3 @@
+# Research data and security
+
+Do not commit patient-level data, identifiers, private paths, credentials, outputs derived from identifiable records, or unpublished institutional materials. Git history can retain removed files. Review all refs and material rights before making the repository public. Use generated synthetic examples for code issues. Never send a patient record in an issue. Article and permitted unmodified published materials follow the publisher's CC BY-NC-ND terms; code permissions are separate and have not yet been granted. Contact the corresponding author through the article for research data requests.
